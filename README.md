@@ -1,8 +1,9 @@
+
 # 📱 Hello World — Pemrograman Mobile Android
 ## Minggu 1 | Semester 6
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7267a950-9120-41cc-82ab-d4eab8e83d99"
+<img  alt="hello" src="https://github.com/user-attachments/assets/76a4ec28-07d0-4805-b553-518c373ef09e" 
        alt="Screenshot"
        width="250"/>
 </p>
