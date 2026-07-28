@@ -1,0 +1,32 @@
+# Project exclude paths
+.gradle/
+/app/build/
+/build/
+/local.properties
+
+# IDE settings
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Android Studio / IntelliJ
+/captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# Output files
+*.apk
+*.aar
+*.ap_
+*.dex
+
+# Secrets
+*.jks
+*.keystore
+secrets.properties
+
+# OS files
+.DS_Store
+Thumbs.db
