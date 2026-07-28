@@ -2,7 +2,7 @@
 ## Minggu 1 | Semester 6
 
 ---<p align="center">
-  <img src="https://raw.githubusercontent.com/abiyujuma/HelloWorldAndroid/main/screenshots/screenshot-home.jpg" width="250"/>
+  <img src="https://raw.githubusercontent.com/abiyujuma/HelloWorldAndroid/main/screenshots/Hello.jpg" width="250"/>
 </p>
 
 
